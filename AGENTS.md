@@ -14,13 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:nav`: `.nav__bar` `.nav__toggle` `.menu` `.menu__close`
-  - `section-script:contact`: `.contact__form` `.contact__status`
-  - `scene-script:manifesto`: `.manifesto__text` `.w`
-  - `scene-script:board`: `.board__grid` `.board__tile`
-  - `scene-script:journal`: `.journal__poster` `.journal__word`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Rest responsibly.` is 17, `Join the club` is 13.
 - The hero wordmark is split into spans so each half can move; the sparkle over the i is a separate span. For a new name, edit the visible spans and the screen-reader text in the h1, and update --len.
 - The palette chips in the hero, the week's swatches and the club and card colours come from the CSS variables in :root: recolour there.
@@ -37,7 +31,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - All notes and Read the note links in journal: now #journal; owner's target: your blog index and the article URLs.
 - Newsletter link in the footer: now #contact; owner's target: your newsletter sign-up URL.
 - Privacy and Terms links in the footer: now #footer; owner's target: your privacy policy and terms pages.
-- The form in `#contact` (fields `name`, `email`, `interest`, `message`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `email`, `interest`, `message`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name softlife (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (24, Unsplash: hero 1, week 7, board 7, edit 4, journal 3, letter 1, contact 1): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
