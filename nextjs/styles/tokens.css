@@ -1,0 +1,22 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #fcf8f3;
+  --color-2: #720808;
+  --color-3: #a10728;
+  --color-4: #fec6d3;
+  --color-5: #f6e6e5;
+  --color-6: #bad4ed;
+  --color-7: #dae9f7;
+  --color-8: #efe4d8;
+  --font-1: "Kalnia", "Kalnia Fallback", Georgia, serif;
+  --font-2: "Onest", "Onest Fallback", Arial, sans-serif;
+  --font-3: "Playwrite US Trad", "Playwrite US Trad Fallback", "Segoe Script", Arial, cursive;
+  --radius-1: clamp(26px, 4.6vw, 64px);
+  --radius-2: 999px 999px 0 0;
+  --radius-3: 999px;
+  --radius-4: clamp(14px, 1.8vw, 26px);
+  --space-1: clamp(16px, 4.2vw, 56px);
+  --space-2: clamp(96px, 12vw, 176px);
+}
+}

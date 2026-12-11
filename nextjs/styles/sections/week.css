@@ -1,0 +1,31 @@
+/* section:week: from the HTML version's <style data-8b-part="section:week"> block */
+@layer template.sections {
+  #week { padding: clamp(96px, 13vh, 132px) var(--space-1) clamp(56px, 8vh, 96px); }
+  #week .week__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); align-items: end; gap: 20px clamp(32px, 6vw, 96px); margin-bottom: clamp(32px, 5vh, 56px); }
+  #week .week__head .m-text-2 { color: var(--color-3); }
+  #week .week__days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: clamp(10px, 1.3vw, 20px); list-style: none; }
+  #week .week__day { display: flex; flex-direction: column; gap: 8px; }
+  #week .week__clip { overflow: hidden; margin-bottom: 8px; }
+  #week .week__frame { aspect-ratio: 4 / 7; }
+  #week .week__swatch { position: absolute; inset: 0; transform: translateY(101%); }
+  #week .week__day:nth-child(1) .week__swatch { background: var(--color-2); }
+  #week .week__day:nth-child(2) .week__swatch { background: var(--color-3); }
+  #week .week__day:nth-child(3) .week__swatch { background: var(--color-4); }
+  #week .week__day:nth-child(4) .week__swatch { background: var(--color-5); }
+  #week .week__day:nth-child(5) .week__swatch { background: var(--color-6); }
+  #week .week__day:nth-child(6) .week__swatch { background: var(--color-7); }
+  #week .week__day:nth-child(7) .week__swatch { background: var(--color-8); }
+  #week .week__title { font-size: clamp(1.125rem, .8rem + .75vw, 1.5rem); color: var(--color-3); }
+  #week .week__meta { color: var(--color-2); }
+  #week .week__note { font-size: .875rem; line-height: 1.5; }
+  @media (max-width: 899px) {
+    #week { padding-top: var(--space-2); }
+    #week .week__head { grid-template-columns: minmax(0, 1fr); }
+    #week .week__days { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+    #week .week__day { display: grid; grid-template-columns: 92px minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 20px; row-gap: 6px; align-items: end; }
+    #week .week__clip { grid-row: 1 / span 3; margin: 0; }
+    #week .week__frame { aspect-ratio: 9 / 16; }
+    #week .week__title { align-self: end; font-size: 1.375rem; }
+    #week .week__note { align-self: start; }
+  }
+}

@@ -1,0 +1,27 @@
+/* section:membership: from the HTML version's <style data-8b-part="section:membership"> block */
+@layer template.sections {
+  #membership { padding: clamp(20px, 3vw, 40px) var(--space-1) var(--space-2); overflow: clip; }
+  #membership .membership__head { display: flex; flex-direction: column; align-items: flex-end; gap: clamp(16px, 2vw, 28px); margin-bottom: clamp(40px, 6vw, 72px); text-align: right; }
+  #membership .membership__head .m-text-6 { max-width: 24rem; }
+  #membership .membership__title { font-size: min(6.25rem, calc((100vw - 2 * var(--space-1) - 25vw) / (var(--len) * .52))); white-space: nowrap; color: var(--color-3); }
+  #membership .membership__cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 24px); list-style: none; }
+  #membership .membership__card { perspective: 1600px; }
+  #membership .membership__flip { position: relative; height: 100%; transform-style: preserve-3d; }
+  #membership .membership__front, #membership .membership__back { backface-visibility: hidden; }
+  #membership .membership__front { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; height: 100%; min-height: clamp(420px, 36vw, 480px); padding: clamp(24px, 2.6vw, 40px); }
+  #membership .membership__back { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 18px; transform: rotateY(180deg); visibility: hidden; }
+  #membership .membership__mono { font-family: var(--font-1); font-size: clamp(8rem, 13vw, 12rem); font-weight: 200; line-height: .8; letter-spacing: -.05em; color: var(--color-4); }
+  #membership .membership__mono b { font-weight: 700; }
+  #membership .membership__card:nth-child(2) .membership__mono { color: var(--color-3); }
+  #membership .membership__price { display: flex; align-items: baseline; gap: 10px; font-family: var(--font-1); font-size: clamp(2.6rem, 2rem + 2vw, 3.75rem); font-weight: 300; line-height: 1; }
+  #membership .membership__perks { display: grid; gap: 8px; width: 100%; padding-top: 16px; border-top: 1px solid currentColor; list-style: none; }
+  #membership .membership__perks li::before { content: "✦ "; font-size: .75em; }
+  #membership .membership__front > a { margin-top: auto; }
+  @media (max-width: 599px) {
+    #membership .membership__title { font-size: 2.6rem; }
+  }
+  @media (max-width: 899px) {
+    #membership .membership__cards { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    #membership .membership__front { min-height: 420px; }
+  }
+}

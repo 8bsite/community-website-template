@@ -1,0 +1,17 @@
+/* scene:journal: from the HTML version's <style data-8b-part="scene:journal"> block */
+@layer template.scenes {
+[data-8b-live] #journal { view-timeline: --journal-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #journal .journal__type > span:nth-of-type(-n+2) { animation-timeline: --journal-t1; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes journal-span-journal-word-translate-d { 0% { translate: 0px var(--journal-room); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); } 40% { translate: 0px 0px; } 60% { translate: 0px 0px; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); } 100% { translate: 0px calc(-1 * var(--journal-room)); } }
+@keyframes journal-span-journal-word-translate-m { 0% { translate: var(--journal-room) 0px; animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); } 40% { translate: 0px 0px; } 60% { translate: 0px 0px; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); } 100% { translate: calc(-1 * var(--journal-room)) 0px; } }
+@keyframes journal-span-journal-word-translate-2-d { 0% { translate: 0px calc(-1 * var(--journal-room)); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); } 40% { translate: 0px 0px; } 60% { translate: 0px 0px; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); } 100% { translate: 0px var(--journal-room); } }
+@keyframes journal-span-journal-word-translate-2-m { 0% { translate: calc(-1 * var(--journal-room)) 0px; animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); } 40% { translate: 0px 0px; } 60% { translate: 0px 0px; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); } 100% { translate: var(--journal-room) 0px; } }
+@media (min-width: 900px) {
+  [data-8b-live] #journal .journal__type > span:nth-of-type(1) { animation-name: journal-span-journal-word-translate-d; }
+  [data-8b-live] #journal .journal__type > span:nth-of-type(2) { animation-name: journal-span-journal-word-translate-2-d; }
+}
+@media (max-width: 899px) {
+  [data-8b-live] #journal .journal__type > span:nth-of-type(1) { animation-name: journal-span-journal-word-translate-m; }
+  [data-8b-live] #journal .journal__type > span:nth-of-type(2) { animation-name: journal-span-journal-word-translate-2-m; }
+}
+}

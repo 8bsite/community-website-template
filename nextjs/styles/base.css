@@ -1,0 +1,18 @@
+/* base: from the HTML version's <style data-8b-part="base"> block */
+@layer template.base {
+  @font-face { font-family: "Kalnia Fallback"; src: local("Georgia"); font-weight: 100 549; size-adjust: 108.6%; ascent-override: 96.6%; descent-override: 27.6%; line-gap-override: 0%; }
+  @font-face { font-family: "Kalnia Fallback"; src: local("Georgia Bold"), local("Georgia-Bold"); font-weight: 550 1000; size-adjust: 111.2%; ascent-override: 94.4%; descent-override: 27%; line-gap-override: 0%; }
+  @font-face { font-family: "Onest Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 99%; ascent-override: 97.9%; descent-override: 31.3%; line-gap-override: 0%; }
+  @font-face { font-family: "Onest Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 105.1%; ascent-override: 92.3%; descent-override: 29.5%; line-gap-override: 0%; }
+  @font-face { font-family: "Playwrite US Trad Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 129.7%; ascent-override: 110.2%; descent-override: 38.5%; line-gap-override: 0%; }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: var(--8b-keep, 100%); text-size-adjust: 100%; }
+  body { margin: 0; background: var(--color-1); color: var(--color-2); overflow-x: clip; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  h1, h2, h3, p, figure, ul, ol, dl, dd { margin: 0; }
+  ul, ol { padding: 0; }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  ::selection { background: var(--color-4); color: var(--color-2); }
+}

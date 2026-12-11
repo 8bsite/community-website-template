@@ -1,0 +1,25 @@
+/* section:nav: from the HTML version's <style data-8b-part="section:nav"> block */
+@layer template.sections {
+  #nav .nav__bar { position: fixed; inset: 0 0 auto 0; z-index: 50; display: flex; align-items: center; gap: clamp(16px, 2.4vw, 32px); padding: 12px var(--space-1); background: var(--color-1); color: var(--color-2); border-bottom: 1px solid color-mix(in srgb, var(--color-3) 16%, transparent); transition: transform .55s cubic-bezier(.2,.7,.1,1); }
+  #nav .nav__bar[data-hidden] { transform: translateY(-102%); }
+  #nav .nav__logo { font-family: var(--font-1); font-size: 1.75rem; font-weight: 200; line-height: 1; letter-spacing: -.02em; color: var(--color-3); text-decoration: none; }
+  #nav .nav__logo b { font-weight: 700; }
+  #nav .nav__bar > nav { margin-left: auto; }
+  #nav .nav__links { display: flex; gap: clamp(14px, 2vw, 30px); list-style: none; }
+  #nav .nav__cta { min-height: 44px; padding: .8em 1.6em; margin-left: clamp(8px, 1.6vw, 24px); }
+  #nav .nav__toggle { display: none; }
+  #nav .menu { position: fixed; inset: 0; z-index: 70; display: flex; flex-direction: column; gap: 32px; padding: 16px var(--space-1) 40px; background: var(--color-2); color: var(--color-1); overflow-y: auto; }
+  #nav .menu[hidden] { display: none; }
+  #nav .menu__top { display: flex; align-items: center; justify-content: space-between; }
+  #nav .menu__links { display: grid; gap: 4px; list-style: none; }
+  #nav .menu__links a { font-family: var(--font-1); font-size: clamp(2.4rem, 9vw, 3.4rem); font-weight: 300; line-height: 1.15; text-decoration: none; }
+  #nav .menu .m-icon-btn::before { background: var(--color-3); }
+  #nav .menu__close .m-icon-btn__glyph { height: 1.5px; border: 0; background: currentColor; transform: rotate(45deg); box-shadow: none; }
+  #nav .menu__close .m-icon-btn__glyph::after { content: ""; display: block; height: 1.5px; background: currentColor; transform: rotate(-90deg); }
+  @media (max-width: 1023px) {
+    #nav .nav__links { display: none; }
+    #nav .nav__cta { margin-left: auto; }
+    #nav .nav__toggle { display: inline-grid; }
+  }
+  @media (max-width: 400px) { #nav .nav__cta { padding: .8em 1.2em; } }
+}

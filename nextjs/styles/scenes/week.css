@@ -1,0 +1,31 @@
+/* scene:week: from the HTML version's <style data-8b-part="scene:week"> block */
+@layer template.scenes {
+[data-8b-live] #week { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] #week .week__days > .week__day > .week__clip > .week__frame { animation-name: week-div-week-frame-translate; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; transform: none; }
+[data-8b-live] #week .week__days > .week__day > .week__clip > .week__frame > img { animation-name: week-div-week-frame-img-scale; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] #week .week__days > .week__day > .week__clip > .week__frame > .week__swatch { animation-name: week-span-week-swatch-translate; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; transform: none; }
+[data-8b-live] #week .week__days > .week__day > :is(.week__title, .week__note) { animation-name: week-h3-week-title-translate, week-h3-week-title-opacity; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+@media (min-width: 900px) {
+  [data-8b-live] #week { view-timeline: --week-pin block; margin-bottom: 160vh; animation-name: week-pin; animation-timeline: --week-pin; animation-range: cover 100vh cover 260vh; animation-timing-function: linear; animation-fill-mode: both; }
+  [data-8b-live] #week .week__days > .week__day { --week-a: calc(0.3 * var(--i, 0)); --week-d: calc(0.3 * var(--n, 7) + 1.35); --week-sink: calc(100% - 0.85 * 4 / 7 * 100%); }
+  [data-8b-live] #week .week__days > .week__day > .week__clip > .week__frame { animation-timeline: --week-pin; animation-range: cover calc(100vh + 160vh * (var(--week-a) + 0) / var(--week-d)) cover calc(100vh + 160vh * (var(--week-a) + 1) / var(--week-d)); }
+  [data-8b-live] #week .week__days > .week__day > .week__clip > .week__frame > img { animation-timeline: --week-pin; animation-range: cover calc(100vh + 160vh * (var(--week-a) + 0.55) / var(--week-d)) cover calc(100vh + 160vh * (var(--week-a) + 1.65) / var(--week-d)); }
+  [data-8b-live] #week .week__days > .week__day > .week__clip > .week__frame > .week__swatch { animation-timeline: --week-pin; animation-range: cover calc(100vh + 160vh * (var(--week-a) + 0.6) / var(--week-d)) cover calc(100vh + 160vh * (var(--week-a) + 1.4) / var(--week-d)); }
+  [data-8b-live] #week .week__days > .week__day > .week__title { animation-timeline: --week-pin; animation-range: cover calc(100vh + 160vh * (var(--week-a) + 0.9) / var(--week-d)) cover calc(100vh + 160vh * (var(--week-a) + 1.4) / var(--week-d)); }
+  [data-8b-live] #week .week__days > .week__day > .week__note { animation-timeline: --week-pin; animation-range: cover calc(100vh + 160vh * (var(--week-a) + 1) / var(--week-d)) cover calc(100vh + 160vh * (var(--week-a) + 1.5) / var(--week-d)); }
+}
+@media (max-width: 899px) {
+  [data-8b-live] #week .week__days > .week__day { view-timeline: --week-item block; view-timeline-inset: 0; --week-sink: calc(100% - 0.95 * 9 / 16 * 100%); }
+  [data-8b-live] #week .week__days > .week__day > .week__clip > .week__frame { animation-timeline: --week-item; animation-range: cover 5vh cover 32.2727vh; }
+  [data-8b-live] #week .week__days > .week__day > .week__clip > .week__frame > img { animation-timeline: --week-item; animation-range: cover 20vh cover 50vh; }
+  [data-8b-live] #week .week__days > .week__day > .week__clip > .week__frame > .week__swatch { animation-timeline: --week-item; animation-range: cover 21.3636vh cover 43.1818vh; }
+  [data-8b-live] #week .week__days > .week__day > .week__title { animation-timeline: --week-item; animation-range: cover 29.5455vh cover 43.1818vh; }
+  [data-8b-live] #week .week__days > .week__day > .week__note { animation-timeline: --week-item; animation-range: cover 32.2727vh cover 45.9091vh; }
+}
+@keyframes week-pin { 0% { translate: 0px 0px; } 100% { translate: 0px 160vh; } }
+@keyframes week-div-week-frame-translate { 0% { translate: 0px var(--week-sink); } 100% { translate: 0px 0px; } }
+@keyframes week-div-week-frame-img-scale { 0% { scale: 1.35; } 100% { scale: 1; } }
+@keyframes week-span-week-swatch-translate { 0% { translate: 0px 0px; } 100% { translate: 0px 101%; } }
+@keyframes week-h3-week-title-translate { 0% { translate: 0px 18px; } 100% { translate: 0px 0px; } }
+@keyframes week-h3-week-title-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+}

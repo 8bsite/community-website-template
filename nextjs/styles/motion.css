@@ -1,0 +1,22 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power3-inout: linear(0, 0, 0.0001, 0.0003, 0.0008, 0.0019, 0.004, 0.0075, 0.0128, 0.0205, 0.0313, 0.0457, 0.0648, 0.0892, 0.1201, 0.1582, 0.2048, 0.261, 0.3281, 0.4073, 0.5, 0.5927, 0.672, 0.739, 0.7952, 0.8418, 0.88, 0.9107, 0.9352, 0.9543, 0.9688, 0.9795, 0.9872, 0.9925, 0.996, 0.998, 0.9992, 0.9998, 1, 1, 1); --ease-expo-out: linear(0, 0.1587, 0.2915, 0.403, 0.4969, 0.576, 0.6429, 0.6996, 0.7476, 0.7883, 0.8229, 0.8523, 0.8772, 0.8983, 0.9162, 0.9312, 0.9438, 0.9544, 0.9632, 0.9705, 0.9766, 0.9815, 0.9855, 0.9887, 0.9913, 0.9933, 0.9949, 0.9962, 0.9971, 0.9979, 0.9984, 0.9989, 0.9992, 0.9994, 0.9996, 0.9997, 0.9998, 0.9999, 0.9999, 1, 1); }
+[data-8b-live] [data-8b-motion~="rule"] .m-rule__label { animation-name: motion-rule-m-rule-label-opacity, motion-rule-m-rule-label-translate; animation-duration: 0.7s; animation-delay: 0.35s; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="rule"].is-in .m-rule__label { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="rule"] .m-rule__line { animation-name: motion-rule-m-rule-line-scale; animation-duration: 1.3s; animation-delay: 0s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="rule"].is-in .m-rule__line { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="embolden"] b .w { animation-name: motion-embolden-b-w-fontweight; animation-duration: 1.1s; animation-delay: calc(0s + 0.06s * var(--i)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; animation-play-state: paused; display: inline-block; }
+[data-8b-live] [data-8b-motion~="embolden"].is-in b .w { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="setdown"] { animation-name: motion-setdown-translate, motion-setdown-rotate, motion-setdown-scale, motion-rule-m-rule-label-opacity; animation-duration: 1.3s, 1.3s, 1.3s, 0.45s; animation-delay: 0s; animation-timing-function: var(--ease-expo-out), cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), linear; animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="setdown"].is-in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="ink"] { animation-name: motion-ink-clippath; animation-duration: 1.8s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="ink"].is-in { animation-play-state: running; }
+@keyframes motion-rule-m-rule-label-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes motion-rule-m-rule-label-translate { 0% { translate: 0px 10px; } 100% { translate: 0px 0px; } }
+@keyframes motion-rule-m-rule-line-scale { 0% { scale: 0 1; } 100% { scale: 1; } }
+@keyframes motion-embolden-b-w-fontweight { 0% { font-weight: 200; } 100% { font-weight: 700; } }
+@keyframes motion-setdown-translate { 0% { translate: 0px 90px; } 100% { translate: 0px 0px; } }
+@keyframes motion-setdown-rotate { 0% { rotate: var(--setdown-rotate-from, -5deg); } 100% { rotate: 0deg; } }
+@keyframes motion-setdown-scale { 0% { scale: 0.94; } 100% { scale: 1; } }
+@keyframes motion-ink-clippath { 0% { clip-path: inset(-40% 100% -40% -10%); } 99.998% { clip-path: inset(-40% -10%); } 100% { clip-path: none; } }
+}

@@ -1,0 +1,28 @@
+/* section:contact: from the HTML version's <style data-8b-part="section:contact"> block */
+@layer template.sections {
+  #contact { padding: var(--space-2) var(--space-1); }
+  #contact .contact__layout { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; gap: clamp(32px, 6vw, 96px); }
+  #contact .contact__door { aspect-ratio: 3 / 4.3; }
+  #contact .contact__leaf { position: absolute; top: 0; bottom: 0; width: 50.5%; background: var(--color-2); }
+  #contact .contact__leaf--l { left: 0; transform: translateX(-101%); }
+  #contact .contact__leaf--r { right: 0; transform: translateX(101%); }
+  #contact .contact__leaf::before { content: ""; position: absolute; inset: 16% 18% 9%; border: 1px solid color-mix(in srgb, var(--color-4) 55%, transparent); border-radius: var(--radius-2); }
+  #contact .contact__leaf::after { content: ""; position: absolute; top: 58%; width: 12px; height: 12px; border-radius: 50%; background: var(--color-4); }
+  #contact .contact__leaf--l::after { right: 7%; }
+  #contact .contact__leaf--r::after { left: 7%; }
+  #contact .contact__info .m-text-2 { color: var(--color-3); }
+  #contact .contact__details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; margin: clamp(28px, 4vw, 48px) 0; }
+  #contact .contact__details h3 { margin-bottom: 8px; }
+  #contact address { font-style: normal; }
+  #contact .contact__form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 28px; padding: clamp(24px, 3vw, 44px); }
+  #contact .contact__wide { grid-column: 1 / -1; }
+  #contact .contact__form .m-btn { justify-self: start; }
+  #contact .contact__status { grid-column: 1 / -1; color: var(--color-3); }
+  @media (max-width: 899px) {
+    #contact .contact__layout { grid-template-columns: minmax(0, 1fr); }
+    #contact .contact__door { width: min(78%, 380px); }
+  }
+  @media (max-width: 559px) {
+    #contact .contact__details, #contact .contact__form { grid-template-columns: minmax(0, 1fr); }
+  }
+}

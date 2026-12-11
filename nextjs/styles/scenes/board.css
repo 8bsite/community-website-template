@@ -1,0 +1,7 @@
+/* scene:board: from the HTML version's <style data-8b-part="scene:board"> block */
+@layer template.scenes {
+[data-8b-live] #board { --board-ease: linear(0, 0, 0.0001, 0.0003, 0.0008, 0.0019, 0.004, 0.0075, 0.0128, 0.0205, 0.0313, 0.0457, 0.0648, 0.0892, 0.1201, 0.1582, 0.2048, 0.261, 0.3281, 0.4073, 0.5, 0.5927, 0.672, 0.739, 0.7952, 0.8418, 0.88, 0.9107, 0.9352, 0.9543, 0.9688, 0.9795, 0.9872, 0.9925, 0.996, 0.998, 0.9992, 0.9998, 1, 1, 1); view-timeline: --board-pin block; margin-bottom: 170vh; animation-name: board-pin; animation-timeline: --board-pin; animation-range: cover 100vh cover 270vh; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #board .board__grid > .board__tile { --board-a: calc(0.3 * (var(--n, 12) - 1 - var(--i, 0))); --board-d: calc(0.3 * var(--n, 12) + 0.7); animation-name: board-deal; animation-timeline: --board-pin; animation-range: cover calc(100vh + 170vh * var(--board-a) / var(--board-d)) cover calc(100vh + 170vh * (var(--board-a) + 1) / var(--board-d)); animation-timing-function: var(--board-ease); animation-fill-mode: both; }
+@keyframes board-pin { 0% { translate: 0px 0px; } 100% { translate: 0px 170vh; } }
+@keyframes board-deal { 0% { translate: var(--board-dx, 0px) var(--board-dy, 0px); rotate: var(--board-tilt, 0deg); scale: 0.52; } 100% { translate: 0px 0px; rotate: 0deg; scale: 1; } }
+}

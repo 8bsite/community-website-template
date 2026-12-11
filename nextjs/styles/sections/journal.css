@@ -1,0 +1,28 @@
+/* section:journal: from the HTML version's <style data-8b-part="section:journal"> block */
+@layer template.sections {
+  #journal { padding: var(--space-2) var(--space-1); }
+  #journal .journal__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 48px; margin-bottom: clamp(40px, 6vw, 80px); }
+  #journal .journal__head .m-text-2 { max-width: 14ch; color: var(--color-3); }
+  #journal .journal__layout { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; gap: clamp(32px, 5vw, 80px); }
+  #journal .journal__poster { position: sticky; top: 12vh; display: flex; align-items: center; justify-content: center; height: 76vh; overflow: hidden; }
+  #journal .journal__type { display: flex; flex-direction: column; align-items: center; gap: .06em; writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--font-1); font-size: min(16vh, 8.2vw); line-height: .86; letter-spacing: -.02em; text-transform: uppercase; color: var(--color-3); }
+  #journal .journal__word { display: block; }
+  #journal .journal__word:first-child { font-weight: 200; }
+  #journal .journal__word:last-child { font-weight: 700; }
+  #journal .journal__list { display: grid; list-style: none; }
+  #journal .journal__entry { display: grid; grid-template-columns: clamp(120px, 14vw, 200px) minmax(0, 1fr); align-items: start; gap: 20px clamp(20px, 3vw, 40px); padding: clamp(24px, 3vw, 40px) 0; border-top: 1px solid color-mix(in srgb, var(--color-2) 25%, transparent); }
+  #journal .journal__entry:last-child { border-bottom: 1px solid color-mix(in srgb, var(--color-2) 25%, transparent); }
+  #journal .journal__thumb { aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--radius-4); }
+  #journal .journal__thumb img { width: 100%; height: 100%; object-fit: cover; }
+  #journal .journal__text { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+  #journal .journal__text h3 { font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.375rem); color: var(--color-3); }
+  #journal .journal__text .m-badge { color: var(--color-3); }
+  @media (max-width: 899px) {
+    #journal .journal__layout { grid-template-columns: minmax(0, 1fr); }
+    #journal .journal__poster { position: relative; top: auto; height: 56vw; }
+    #journal .journal__type { flex-direction: column; align-items: center; writing-mode: horizontal-tb; transform: none; font-size: 15vw; }
+  }
+  @media (max-width: 559px) {
+    #journal .journal__entry { grid-template-columns: 96px minmax(0, 1fr); }
+  }
+}

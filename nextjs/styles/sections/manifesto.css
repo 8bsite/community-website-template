@@ -1,0 +1,11 @@
+/* section:manifesto: from the HTML version's <style data-8b-part="section:manifesto"> block */
+@layer template.sections {
+  #manifesto { position: relative; isolation: isolate; color: var(--color-1); padding: clamp(150px, 26vh, 260px) var(--space-1) var(--space-2); }
+  #manifesto .manifesto__ground { position: absolute; inset: 0; z-index: -1; background: var(--color-2); clip-path: inset(0px calc(0% - 0px) 0px calc(0% - 0px)); }
+  #manifesto .manifesto__inner { max-width: 70rem; margin: 0 auto; }
+  #manifesto .m-rule { color: var(--color-4); }
+  #manifesto .manifesto__text { margin-top: clamp(28px, 4vw, 56px); font-size: clamp(1.85rem, .9rem + 3.6vw, 4.25rem); line-height: 1.1; text-wrap: pretty; }
+  #manifesto .manifesto__text b { color: var(--color-4); }
+  #manifesto .manifesto__foot { background: var(--color-2); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 16px 40px; margin-top: clamp(40px, 6vw, 80px); padding-top: 20px; border-top: 1px solid color-mix(in srgb, var(--color-4) 40%, transparent); }
+  #manifesto .manifesto__note { max-width: 32rem; color: var(--color-5); }
+}

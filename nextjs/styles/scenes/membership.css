@@ -1,0 +1,33 @@
+/* scene:membership: from the HTML version's <style data-8b-part="scene:membership"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] #membership { view-timeline: --membership-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #membership .membership__title { animation-timeline: --membership-t1; animation-range: cover 0% cover 75vh; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #membership .membership__cards > .membership__card > .membership__flip > .membership__back { animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #membership .membership__cards > .membership__card > .membership__flip { animation-name: membership-div-membership-flip-rotatey; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; transform: none; }
+@keyframes membership-h2-membership-title-translate-d { 0% { translate: -25vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes membership-h2-membership-title-translate-m { 0% { translate: -18vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes membership-div-membership-back-visibility { 0% { visibility: visible; } 99.998% { visibility: visible; } 100% { visibility: hidden; } }
+@keyframes membership-div-membership-back-visibility-2 { 0% { visibility: visible; } 25.9259% { visibility: visible; } 99.998% { visibility: visible; } 100% { visibility: hidden; } }
+@keyframes membership-div-membership-back-visibility-3 { 0% { visibility: visible; } 41.1765% { visibility: visible; } 99.998% { visibility: visible; } 100% { visibility: hidden; } }
+@keyframes membership-div-membership-flip-rotatey { 0% { rotate: y -180deg; } 100% { rotate: y 0deg; } }
+@media (min-width: 600px) {
+  [data-8b-live] #membership .membership__title { animation-name: membership-h2-membership-title-translate-d; }
+}
+@media (min-width: 900px) {
+  [data-8b-live] #membership .membership__cards { view-timeline: --membership-t2 block; view-timeline-inset: 0; }
+  [data-8b-live] #membership .membership__cards > .membership__card > .membership__flip > .membership__back { animation-timeline: --membership-t2; animation-range: cover 10vh cover calc(45.2941vh + 12.353vh * var(--i)); }
+  [data-8b-live] #membership .membership__cards > li:nth-of-type(1) > .membership__flip > .membership__back { animation-name: membership-div-membership-back-visibility; }
+  [data-8b-live] #membership .membership__cards > li:nth-of-type(2) > .membership__flip > .membership__back { animation-name: membership-div-membership-back-visibility-2; }
+  [data-8b-live] #membership .membership__cards > li:nth-of-type(3) > .membership__flip > .membership__back { animation-name: membership-div-membership-back-visibility-3; }
+  [data-8b-live] #membership .membership__cards > .membership__card > .membership__flip { animation-timeline: --membership-t2; animation-range: cover calc(10vh + 12.3529vh * var(--i)) cover calc(45.2941vh + 12.353vh * var(--i)); }
+}
+@media (max-width: 599px) {
+  [data-8b-live] #membership .membership__title { animation-name: membership-h2-membership-title-translate-m; }
+}
+@media (max-width: 899px) {
+  [data-8b-live] #membership .membership__cards > .membership__card > .membership__flip > .membership__back { animation-name: membership-div-membership-back-visibility; animation-timeline: --membership-item; animation-range: cover 8vh cover 60vh; }
+  [data-8b-live] #membership .membership__cards > .membership__card > .membership__flip { animation-timeline: --membership-item; animation-range: cover 8vh cover 60vh; }
+  [data-8b-live] #membership .membership__cards > .membership__card { view-timeline: --membership-item block; view-timeline-inset: 0; }
+}
+}

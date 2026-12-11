@@ -1,0 +1,24 @@
+/* section:edit: from the HTML version's <style data-8b-part="section:edit"> block */
+@layer template.sections {
+  #edit { padding: var(--space-2) var(--space-1); }
+  #edit .edit__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); align-items: end; gap: 20px clamp(32px, 6vw, 96px); margin-bottom: clamp(40px, 6vw, 80px); }
+  #edit .edit__head .m-text-2 { color: var(--color-3); }
+  #edit .edit__body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: clamp(32px, 6vw, 96px); }
+  #edit .edit__stage { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  #edit .edit__shot { position: relative; overflow: hidden; aspect-ratio: 4 / 5; border-radius: var(--radius-1); }
+  #edit .edit__slide, #edit .edit__hold { position: absolute; inset: 0; }
+  #edit .edit__slide { overflow: hidden; }
+  #edit .edit__shot:nth-child(1) .edit__slide { background: var(--color-6); }
+  #edit .edit__shot:nth-child(2) .edit__slide { background: var(--color-4); }
+  #edit .edit__shot:nth-child(3) .edit__slide { background: var(--color-7); }
+  #edit .edit__shot:nth-child(4) .edit__slide { background: var(--color-2); }
+  #edit .edit__arch { position: absolute; left: 17%; right: 17%; top: 11%; bottom: 0; }
+  #edit .edit__list { display: grid; gap: clamp(40px, 6vw, 72px); }
+  #edit .edit__item { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding-top: 24px; border-top: 1px solid color-mix(in srgb, var(--color-2) 25%, transparent); }
+  #edit .edit__item h3 { color: var(--color-3); font-size: clamp(1.75rem, 1.2rem + 1.8vw, 2.75rem); }
+  #edit .edit__price { font-family: var(--font-1); font-size: 1.75rem; font-weight: 300; line-height: 1; }
+  #edit .edit__item p:not([class]) { max-width: 26rem; }
+  @media (max-width: 1023px) {
+    #edit .edit__head, #edit .edit__body { grid-template-columns: minmax(0, 1fr); }
+  }
+}

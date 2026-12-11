@@ -1,0 +1,13 @@
+/* scene:letter: from the HTML version's <style data-8b-part="scene:letter"> block */
+@layer template.scenes {
+[data-8b-live] #letter { view-timeline: --letter-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #letter .letter__motto { animation-timeline: --letter-t1; animation-range: cover calc(100% - 100vh) cover calc(100% - 25vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes letter-p-letter-motto-translate-d { 0% { translate: 0px 0px; } 100% { translate: 25vw 0px; } }
+@keyframes letter-p-letter-motto-translate-m { 0% { translate: 0px 0px; } 100% { translate: 18vw 0px; } }
+@media (min-width: 600px) {
+  [data-8b-live] #letter .letter__motto { animation-name: letter-p-letter-motto-translate-d; }
+}
+@media (max-width: 599px) {
+  [data-8b-live] #letter .letter__motto { animation-name: letter-p-letter-motto-translate-m; }
+}
+}

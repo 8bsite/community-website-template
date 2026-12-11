@@ -1,0 +1,43 @@
+/* section:board: from the HTML version's <style data-8b-part="section:board"> block */
+@layer template.sections {
+  #board { padding: clamp(80px, 11vh, 112px) var(--space-1) clamp(28px, 5vh, 56px); }
+  #board .board__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 10px 48px; margin-bottom: clamp(18px, 3vh, 32px); }
+  #board .board__head .m-text-2 { color: var(--color-3); font-size: clamp(2.3rem, 1.2rem + 3.4vw, 4.6rem); }
+  #board .board__lede { max-width: 25rem; }
+  #board .board__grid { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: repeat(3, clamp(110px, calc((100svh - 300px) / 3), 230px)); grid-template-areas: "car car poster legs lockup drink" "lips gingham poster legs chair drink" "ooo ooo stripes gift chair roses"; gap: clamp(8px, 1vw, 14px); list-style: none; }
+  #board .board__tile { position: relative; overflow: hidden; border-radius: var(--radius-4); container-type: size; }
+  #board .board__tile:has(> img) { background: var(--color-8); }
+  #board .board__tile > img { width: 100%; height: 100%; object-fit: cover; }
+  #board .board__tile--car { grid-area: car; }
+  #board .board__tile--poster { grid-area: poster; }
+  #board .board__tile--legs { grid-area: legs; }
+  #board .board__tile--lockup { grid-area: lockup; }
+  #board .board__tile--drink { grid-area: drink; }
+  #board .board__tile--lips { grid-area: lips; }
+  #board .board__tile--gingham { grid-area: gingham; display: grid; place-items: center; background-color: var(--color-1); background-image: linear-gradient(90deg, color-mix(in srgb, var(--color-6) 62%, transparent) 50%, transparent 50%), linear-gradient(color-mix(in srgb, var(--color-6) 62%, transparent) 50%, transparent 50%); background-size: 26px 26px; }
+  #board .board__tile--gingham .m-badge { background: var(--color-1); color: var(--color-2); }
+  #board .board__tile--chair { grid-area: chair; }
+  #board .board__tile--ooo { grid-area: ooo; }
+  #board .board__tile--stripes { grid-area: stripes; background: repeating-linear-gradient(90deg, var(--color-7) 0 13%, var(--color-1) 13% 26%); }
+  #board .board__tile--gift { grid-area: gift; }
+  #board .board__tile--roses { grid-area: roses; }
+  #board .board__poster { position: absolute; inset: 5cqh 0; display: flex; flex-direction: column; align-items: center; justify-content: center; writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--font-1); font-size: min(46cqw, 25cqh); line-height: .86; letter-spacing: -.02em; text-transform: uppercase; color: var(--color-3); }
+  #board .board__poster span:first-child { font-weight: 200; }
+  #board .board__poster span:last-child { font-weight: 700; }
+  #board .board__lockup { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; font-family: var(--font-1); font-size: min(24cqh, 26cqw); font-weight: 400; line-height: .84; letter-spacing: .02em; text-transform: uppercase; color: var(--color-4); }
+  #board .board__script { position: relative; z-index: 1; margin: -.32em 0 -.42em; font-size: min(26cqh, 28cqw); line-height: 1.4; color: var(--color-1); transform: rotate(-8deg); }
+  #board .board__ooo { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 6cqh; padding: 8cqh 7cqw; }
+  #board .board__ooo-big { font-family: var(--font-1); font-size: min(30cqh, 12cqw); font-weight: 300; line-height: .9; letter-spacing: -.02em; color: var(--color-3); }
+  #board .board__ooo-big b { font-weight: 700; }
+  #board .board__quote { position: absolute; left: 8%; right: 8%; top: 50%; translate: 0 -50%; padding: 9cqh 6cqw; border-radius: var(--radius-3); background: var(--color-1); color: var(--color-3); font-family: var(--font-1); font-size: min(14cqh, 13cqw); font-weight: 300; line-height: 1; text-align: center; }
+  #board .board__quote b { font-weight: 700; }
+  @media (max-width: 767px) {
+    #board { padding-top: 76px; }
+    #board .board__head { margin-bottom: 14px; }
+    #board .board__head .m-text-2 { font-size: 2.3rem; }
+    #board .board__lede { font-size: .9375rem; line-height: 1.5; }
+    #board .board__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(6, clamp(64px, calc((100svh - 300px) / 6), 130px)); grid-template-areas: "car car poster" "lips gingham poster" "legs lockup drink" "legs chair drink" "stripes chair gift" "ooo ooo roses"; gap: 6px; }
+    #board .board__tile--gingham { background-size: 16px 16px; }
+    #board .board__tile--gingham .m-badge { font-size: .5625rem; padding: .4em .7em; }
+  }
+}

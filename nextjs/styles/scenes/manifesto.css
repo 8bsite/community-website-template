@@ -1,0 +1,17 @@
+/* scene:manifesto: from the HTML version's <style data-8b-part="scene:manifesto"> block */
+@layer template.scenes {
+[data-8b-live] #manifesto { view-timeline: --manifesto-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #manifesto .manifesto__ground { animation-timeline: --manifesto-t1; animation-range: cover 0% cover 70vh; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #manifesto .manifesto__text .w { display: inline-block; }
+[data-8b-live] #manifesto .manifesto__inner { animation-name: manifesto-div-manifesto-inner-translate, manifesto-div-manifesto-inner-opacity; animation-timeline: --manifesto-t1; animation-range: cover 0% cover 70vh, cover 56vh cover 70vh; animation-timing-function: linear, cubic-bezier(0.3333, 0.6667, 0.6667, 1); animation-fill-mode: both; transform: none; }
+@keyframes manifesto-div-manifesto-ground-clippath-d { 0% { clip-path: inset(0px calc(50% - 32px)); } 99.998% { clip-path: inset(0px calc(0.005% - 0.0032px)); } 100% { clip-path: inset(0px 0%); } }
+@keyframes manifesto-div-manifesto-ground-clippath-m { 0% { clip-path: inset(0px calc(50% - 17px)); } 99.998% { clip-path: inset(0px calc(0.005% - 0.0017px)); } 100% { clip-path: inset(0px 0%); } }
+@keyframes manifesto-div-manifesto-inner-translate { 0% { translate: 0px 16vh; } 100% { translate: 0px 0px; } }
+@keyframes manifesto-div-manifesto-inner-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@media (min-width: 720px) {
+  [data-8b-live] #manifesto .manifesto__ground { animation-name: manifesto-div-manifesto-ground-clippath-d; }
+}
+@media (max-width: 719px) {
+  [data-8b-live] #manifesto .manifesto__ground { animation-name: manifesto-div-manifesto-ground-clippath-m; }
+}
+}

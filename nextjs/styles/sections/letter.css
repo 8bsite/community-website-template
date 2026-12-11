@@ -1,0 +1,19 @@
+/* section:letter: from the HTML version's <style data-8b-part="section:letter"> block */
+@layer template.sections {
+  #letter { padding: var(--space-2) var(--space-1) clamp(28px, 4vw, 48px); overflow: clip; }
+  #letter .letter__layout { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: end; gap: clamp(28px, 5vw, 80px); }
+  #letter .letter__portrait { aspect-ratio: 3 / 4; }
+  #letter .letter__sheet { padding: clamp(28px, 4.4vw, 68px); }
+  #letter .letter__sheet .m-text-2 { color: var(--color-3); }
+  #letter .letter__body { display: grid; gap: 1em; max-width: 36rem; margin-top: 28px; }
+  #letter .letter__sign { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; margin-top: 24px; }
+  #letter .letter__signature { color: var(--color-3); }
+  #letter .letter__motto { margin-top: clamp(56px, 8vw, 112px); font-size: min(6.25rem, calc((100vw - 2 * var(--space-1) - 25vw) / (var(--len) * .52))); line-height: .9; white-space: nowrap; color: var(--color-3); }
+  @media (max-width: 899px) {
+    #letter .letter__layout { grid-template-columns: minmax(0, 1fr); }
+    #letter .letter__portrait { width: min(72%, 360px); }
+  }
+  @media (max-width: 599px) {
+    #letter .letter__motto { font-size: 2.6rem; white-space: normal; }
+  }
+}

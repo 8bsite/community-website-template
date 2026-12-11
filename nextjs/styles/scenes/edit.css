@@ -1,0 +1,37 @@
+/* scene:edit: from the HTML version's <style data-8b-part="scene:edit"> block */
+@layer template.scenes {
+  @media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+    @media (min-width: 1024px) {
+    [data-8b-live] #edit .edit__stage { position: sticky; top: 14vh; display: block; height: 72vh; }
+    }
+    @media (min-width: 1024px) {
+    [data-8b-live] #edit .edit__shot { position: absolute; inset: 0; aspect-ratio: auto; }
+    }
+    @media (min-width: 1024px) {
+    [data-8b-live] #edit .edit__arch { left: 22%; right: 22%; top: 12%; }
+    }
+    @media (min-width: 1024px) {
+    [data-8b-live] #edit .edit__item { min-height: 58vh; }
+    }
+  }
+}
+@layer template.scenes {
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+@media (min-width: 1024px) {
+  [data-8b-live] #edit { timeline-scope: --edit-t1; }
+  [data-8b-live] #edit .edit__list { view-timeline: --edit-t1 block; view-timeline-inset: 0; }
+  [data-8b-live] #edit .edit__stage > figure:is(:nth-of-type(2), :nth-of-type(3), :nth-of-type(4)) > .edit__slide, [data-8b-live] #edit .edit__stage > figure:is(:nth-of-type(2), :nth-of-type(3), :nth-of-type(4)) > .edit__slide > .edit__hold, [data-8b-live] #edit .edit__stage > figure:is(:nth-of-type(2), :nth-of-type(3), :nth-of-type(4)) > .edit__slide > .edit__hold > .edit__arch { animation-timeline: --edit-t1; animation-fill-mode: both; transform: none; }
+  [data-8b-live] #edit .edit__stage > figure:nth-of-type(2) > .edit__slide { animation-name: edit-div-edit-slide-translate; animation-range: cover calc(7.5472% + 59.434vh) cover calc(26.4151% + 33.0189vh); animation-timing-function: var(--ease-power2-inout); }
+  [data-8b-live] #edit .edit__stage > figure:nth-of-type(2) > .edit__slide > .edit__hold { animation-name: edit-div-edit-hold-translate; animation-range: cover calc(7.5472% + 59.434vh) cover calc(26.4151% + 33.0189vh); animation-timing-function: var(--ease-power2-inout); }
+  [data-8b-live] #edit .edit__stage > figure:nth-of-type(2) > .edit__slide > .edit__hold > .edit__arch { animation-name: edit-div-edit-arch-scale; animation-range: cover calc(11.3208% + 54.1509vh) cover calc(35.8491% + 19.8113vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+  [data-8b-live] #edit .edit__stage > figure:nth-of-type(3) > .edit__slide { animation-name: edit-div-edit-slide-translate; animation-range: cover calc(35.8491% + 19.8113vh) cover calc(54.717% - 6.6038vh); animation-timing-function: var(--ease-power2-inout); }
+  [data-8b-live] #edit .edit__stage > figure:nth-of-type(3) > .edit__slide > .edit__hold { animation-name: edit-div-edit-hold-translate; animation-range: cover calc(35.8491% + 19.8113vh) cover calc(54.717% - 6.6038vh); animation-timing-function: var(--ease-power2-inout); }
+  [data-8b-live] #edit .edit__stage > figure:nth-of-type(3) > .edit__slide > .edit__hold > .edit__arch { animation-name: edit-div-edit-arch-scale; animation-range: cover calc(39.6226% + 14.5283vh) cover calc(64.1509% - 19.8113vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+  [data-8b-live] #edit .edit__stage > figure:nth-of-type(4) > .edit__slide { animation-name: edit-div-edit-slide-translate; animation-range: cover calc(64.1509% - 19.8113vh) cover calc(83.0189% - 46.2264vh); animation-timing-function: var(--ease-power2-inout); }
+  [data-8b-live] #edit .edit__stage > figure:nth-of-type(4) > .edit__slide > .edit__hold { animation-name: edit-div-edit-hold-translate; animation-range: cover calc(64.1509% - 19.8113vh) cover calc(83.0189% - 46.2264vh); animation-timing-function: var(--ease-power2-inout); }
+  [data-8b-live] #edit .edit__stage > figure:nth-of-type(4) > .edit__slide > .edit__hold > .edit__arch { animation-name: edit-div-edit-arch-scale; animation-range: cover calc(67.9245% - 25.0943vh) cover calc(92.4528% - 59.434vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+}
+@keyframes edit-div-edit-slide-translate { 0% { translate: 0px 100%; } 100% { translate: 0px 0px; } }
+@keyframes edit-div-edit-hold-translate { 0% { translate: 0px -100%; } 100% { translate: 0px 0px; } }
+@keyframes edit-div-edit-arch-scale { 0% { scale: 1.12; } 100% { scale: 1; } }
+}
